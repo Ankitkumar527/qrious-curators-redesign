@@ -1,0 +1,97 @@
+
+.portfolio {
+  background-color: #111111;
+  color: white;
+  padding: 90px 7%;
+}
+
+.portfolio-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.portfolio-tag {
+  color: #FF7B7B;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.portfolio-heading h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.portfolio-heading h2 span {
+  color: #FF7B7B;
+}
+
+.portfolio-heading p {
+  color: #aaaaaa;
+}
+
+.portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.portfolio-card {
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+}
+
+.portfolio-image {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-image span {
+  font-size: 55px;
+  font-weight: bold;
+  color: white;
+  opacity: 0.8;
+}
+
+.project-one {
+  background: linear-gradient(135deg, #493333, #FF7B7B);
+}
+
+.project-two {
+  background: linear-gradient(135deg, #292929, #777777);
+}
+
+.project-three {
+  background: linear-gradient(135deg, #512e38, #b45b70);
+}
+
+.portfolio-info {
+  padding: 20px;
+}
+
+.portfolio-info h3 {
+  margin: 0 0 8px;
+}
+
+.portfolio-info p {
+  color: #FF7B7B;
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .portfolio-container {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-heading h2 {
+    font-size: 30px;
+  }
+}

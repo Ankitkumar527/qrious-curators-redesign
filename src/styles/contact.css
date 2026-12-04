@@ -1,0 +1,113 @@
+
+.contact {
+  background-color: #111111;
+  color: white;
+  padding: 90px 7%;
+}
+
+.contact-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.contact-tag {
+  color: #FF7B7B;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.contact-heading h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.contact-heading h2 span {
+  color: #FF7B7B;
+}
+
+.contact-heading p {
+  color: #aaaaaa;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.contact-info h3 {
+  font-size: 26px;
+  margin-top: 0;
+}
+
+.contact-info > p {
+  color: #aaaaaa;
+  line-height: 1.7;
+}
+
+.contact-detail {
+  margin-top: 30px;
+}
+
+.contact-detail h4 {
+  color: #FF7B7B;
+  margin-bottom: 8px;
+}
+
+.contact-detail p {
+  color: #cccccc;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  background-color: #222222;
+  border: 1px solid #444444;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #FF7B7B;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background-color: #FF7B7B;
+  color: #111111;
+  border: none;
+  padding: 15px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #ff9999;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-heading h2 {
+    font-size: 30px;
+  }
+}

@@ -1,0 +1,148 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.hero {
+  width: 100%;
+  min-height: 600px;
+  background-color: #111111;
+  color: white;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 650px;
+  min-width: 0;
+}
+
+.hero-tag {
+  color: #FF7B7B;
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: #FF7B7B;
+}
+
+.hero-description {
+  color: #AAAAAA;
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 480px;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-btn {
+  background-color: #FF7B7B;
+  color: #111111;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-btn:hover {
+  background-color: white;
+}
+
+.hero-link {
+  color: white;
+  text-decoration: none;
+}
+
+.hero-link:hover {
+  color: #FF7B7B;
+}
+
+.hero-design {
+  width: 300px;
+  height: 300px;
+  border: 1px solid #444444;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.design-circle {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #FF7B7B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.design-circle span {
+  color: #111111;
+  font-size: 100px;
+  font-weight: bold;
+}
+
+.hero-design p {
+  color: #AAAAAA;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 70px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-design {
+    width: 230px;
+    height: 230px;
+    align-self: center;
+  }
+
+  .design-circle {
+    width: 150px;
+    height: 150px;
+  }
+
+  .design-circle span {
+    font-size: 75px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-buttons {
+    flex-wrap: wrap;
+  }
+}
